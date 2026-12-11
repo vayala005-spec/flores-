@@ -23,10 +23,11 @@ html {
     --rosa-claro:#f1afea;
     --rosa-oscuro:#ee8dee;
     --azul:#185169;
+    --azul-claro:#94d5eb;
     --amarillo:#f0eca9;
     --verde:#c1fbb3;
     --morado:#452d5e;
-    --morado-claro:#dcbcf7;
+    --morado-claro:#c593ee;
 }
 
 /*Configuración Body y barra de navegación*/
@@ -100,6 +101,78 @@ button {
   color: var(--rosa-oscuro);
 }
 
+/* Carro de compras y favoritos. */
+.cart-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 248, 225, 0.35);
+  background: var(--morado-claro);
+  color: var(--negro);
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: transform 200ms ease, background-color 200ms ease;
+}
+
+.favoritos {
+  color: #ee2727;
+}
+
+
+.cart-trigger:hover {
+  transform: translateY(-1px);
+  background: var(--azul-claro);
+  color: #0a0a0a;
+}
+
+
+.cart-trigger__count {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--rosa-oscuro);
+  color: var(--cream);
+  font-size: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-container {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.cart-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+.favoritos {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color:red;
+  cursor: pointer;
+}
+.favoritos i {
+  line-height: 1;
+}
 
 /* Botón hamburguesa: se muestra solo en móvil. */
 .menu-toggle {
