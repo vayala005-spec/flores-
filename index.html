@@ -40,15 +40,15 @@
 
     <!-- Botón del carrito de compras -->
       <div class="carro-box">
-      <a class="cart-trigger" aria-label="carro-fav">
+      <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carrito de compras" aria-haspopup="dialog" aria-expanded="false" aria-controls="cart-drawer">
           <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
-          <span class="cart-trigger__count" id="cart-count">0</span>
+          <span class="cart-trigger__count" id="cart-count" aria-live="polite">0</span>
+      </button>
 
     <!-- Botón para lista de deseos -->
         <button class="favoritos" id="favoritos" type="button" aria-label="lista de favoritos">
           <i class="fa-solid fa-heart" aria-hidden="true"></i>
         </button>
-       </a>
 </div>
 
     <!-- Botón del menú para pantallas pequeñas -->
@@ -125,17 +125,18 @@
         <button class="category-pill is-active" type="button" data-category="todo" role="tab" aria-selected="true">
           <i class="fa-solid fa-heart" aria-hidden="true"></i> Todo
         </button>
-        <button class="category-pill" type="button" data-category="Ramos para Bodas" role="tab" aria-selected="false">
+        <button class="category-pill" type="button" data-category="Bodas" role="tab" aria-selected="false">
           <i class="fa-solid fa-church" aria-hidden="true"></i> Ramos para Bodas 
         </button>
-        <button class="category-pill" type="button" data-category="Ramos para el Diario" role="tab" aria-selected="false">
+        <button class="category-pill" type="button" data-category="Diario" role="tab" aria-selected="false">
           <i class="fa-solid fa-crown" aria-hidden="true"></i> Ramos para el Diario
         </button>
-        <button class="category-pill" type="button" data-category="Ramos para el hogar" role="tab" aria-selected="false">
+        <button class="category-pill" type="button" data-category="Hogar" role="tab" aria-selected="false">
           <i class="fa-solid fa-house" aria-hidden="true"></i> Ramos para el hogar
         </button>
       </div>
 
+      <div class="product-grid" id="latona-grid" aria-live="polite"></div>
 
 
   </section>
@@ -199,6 +200,27 @@
 
 
 </footer>
+
+<button class="cart-backdrop" id="cart-latona" type="button" aria-label="Cerrar carrito" hidden></button>
+
+<aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+  <div class="cart-drawer__header">
+    <h2 id="cart-title">Tu carrito</h2>
+    <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+  </div>
+  <div class="cart-items" id="cart-items" aria-live="polite">
+    <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el catálogo.</p>
+  </div>
+  <div class="cart-drawer__footer">
+    <p class="cart-total">Total: <strong id="cart-total">$0 MXN</strong></p>
+    <div class="cart-drawer__actions">
+      <button class="cart-clear" id="cart-clear" type="button" disabled>Vaciar carrito</button>
+      <button class="cart-checkout" id="cart-checkout" type="button" disabled>Registrar compra</button>
+    </div>
+  </div>
+</aside>
 
 <!--Enlace externo del js para iconos-->
 <script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
