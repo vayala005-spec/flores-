@@ -119,7 +119,7 @@ const productosamorino = [
   nombre: "Pureza Eterna",
   categoria: "Bodas",
   image: "IMG/boda 2.jpg",
-  etiqueta: "más vendidos",
+  etiqueta: "Más vendidos",
   descripcion: "Ramo nupcial en tonos blancos con calas, claveles, flores azules y lirios. Un diseño fresco, elegante y delicado.",
   precio: 3200
 },
@@ -128,7 +128,7 @@ const productosamorino = [
   nombre: "Atardecer Romántico",
   categoria: "Bodas",
   image: "IMG/boda 3.jpg",
-  etiqueta: "ramos otoñales",
+  etiqueta: "Ramos otoñales",
   descripcion: "Ramo de novia en tonos durazno, coral y blanco, con orquídeas, rosas y amapolas. Ideal para una boda cálida y romántica.",
   precio: 3500
 },
@@ -137,7 +137,7 @@ const productosamorino = [
   nombre: "Elegancia Blanca",
   categoria: "Bodas",
   image: "IMG/boda 4.jpg",
-  etiqueta: "clásicos de boda",
+  etiqueta: "Clásicos de boda",
   descripcion: "Espectacular ramo cascada compuesto por calas blancas y follaje natural. Un diseño minimalista y sofisticado para novias.",
   precio: 2900
 },
@@ -146,7 +146,7 @@ const productosamorino = [
   nombre: "Romance de Medianoche",
   categoria: "Bodas",
   image: "IMG/boda 5.jpg",
-  etiqueta: "exclusivos",
+  etiqueta: "Exclusivos",
   descripcion: "Ramo de novia estilo cascada con rosas blancas, calas y flores en tonos vino. Una combinación elegante y atrevida.",
   precio: 3900
 },
@@ -155,7 +155,7 @@ const productosamorino = [
   nombre: "Royal Burgundy",
   categoria: "Bodas",
   image: "IMG/boda 6.jpg",
-  etiqueta: "romanticismo",
+  etiqueta: "Romanticismo",
   descripcion: "Diseño floral exclusivo con rosas blancas, orquídeas y flores color borgoña. Perfecto para una boda elegante y sofisticada.",
   precio: 3200
 },
@@ -164,7 +164,7 @@ const productosamorino = [
   nombre: "Pink Harmony",
   categoria: "Hogar",
   image: "IMG/florero 1.jpg",
-  etiqueta: "",
+  etiqueta: "Temporada primavera",
   descripcion: "Arreglo floral en florero con anturios rosados, dalias color vino y flores delicadas. Una combinación artística para decorar cualquier espacio.",
   precio: 1850
 },
@@ -173,7 +173,7 @@ const productosamorino = [
   nombre: "White Serenity",
   categoria: "Hogar",
   image: "IMG/florero 2.jpg",
-  etiqueta: "",
+  etiqueta: "Clásicos de hogar",
   descripcion: "Arreglo elegante con hortensias blancas, flores rosadas y anturios. Presentado en un florero decorativo de estilo contemporáneo.",
   precio: 2200
 },
@@ -182,7 +182,7 @@ const productosamorino = [
   nombre: "Blush Garden",
   categoria: "Hogar",
   image: "IMG/florero 3.jpg",
-  etiqueta: "",
+  etiqueta: "Drama floral",
   descripcion: "Composición floral con hortensias rosadas, rosas blancas, orquídeas y calas. Ideal para darle un toque romántico y elegante al hogar.",
   precio: 2450
 },
@@ -191,7 +191,7 @@ const productosamorino = [
   nombre: "Burgundy Dreams",
   categoria: "Hogar",
   image: "IMG/florero 4.jpg",
-  etiqueta: "",
+  etiqueta: "Temporada otoñal",
   descripcion: "Arreglo decorativo con hortensias blancas, flores color vino y follaje natural. Una propuesta sofisticada para espacios modernos.",
   precio: 1950
 },
@@ -200,7 +200,7 @@ const productosamorino = [
   nombre: "Coral Sunset",
   categoria: "Hogar",
   image: "IMG/florero 5.jpg",
-  etiqueta: "",
+  etiqueta: "Pop de color",
   descripcion: "Arreglo floral con dalias en tonos coral, flores amarillas y hortensias verdes. Un diseño lleno de color y personalidad.",
   precio: 2100
 },
@@ -209,7 +209,7 @@ const productosamorino = [
   nombre: "Soft Elegance",
   categoria: "Hogar",
   image: "IMG/florero 6.jpg",
-  etiqueta: "",
+  etiqueta: "Soft Elegance",
   descripcion: "Composición artística con flores en tonos rosa pastel, durazno y blanco, acompañadas de follaje natural. Perfecta para decorar interiores.",
   precio: 2350
 },
@@ -218,7 +218,7 @@ const productosamorino = [
   nombre: "Berry Love",
   categoria: "Diario",
   image: "IMG/ramos 1.jpg",
-  etiqueta: "",
+  etiqueta: "Unicos",
   descripcion: "Ramo especial con rosas rosadas, anturios, claveles y flores en tonos vino. Presentado en un envoltorio elegante en tonos rosa y borgoña.",
   precio: 1850
 },
@@ -227,7 +227,7 @@ const productosamorino = [
   nombre: "Red Passion",
   categoria: "Diario",
   image: "IMG/ramos 2.jpg",
-  etiqueta: "",
+  etiqueta: "Más vendidos",
   descripcion: "Espectacular ramo de rosas rojas naturales con envoltura blanca y listones rojos. El detalle perfecto para expresar amor y admiración.",
   precio: 2200
 },
@@ -236,7 +236,7 @@ const productosamorino = [
   nombre: "Golden Bouquet",
   categoria: "Diario",
   image: "IMG/ramos 3.jpg",
-  etiqueta: "",
+  etiqueta: "Temporada primavera",
   descripcion: "Ramo premium con rosas en tonos crema y durazno, ranúnculos y flores de temporada. Un diseño cálido, natural y elegante.",
   precio: 1950
 },
@@ -245,7 +245,7 @@ const productosamorino = [
   nombre: "Autumn Romance",
   categoria: "Diario",
   image: "IMG/ramos 4.jpg",
-  etiqueta: "",
+  etiqueta: "Temporada otoña",
   descripcion: "Ramo de estilo otoñal con rosas blancas, flores color vino y tonos terracota. Envuelto en papel decorativo en tonos neutros.",
   precio: 1750
 },
@@ -254,7 +254,7 @@ const productosamorino = [
   nombre: "Pink Dream",
   categoria: "Diario",
   image: "IMG/ramos 5.jpg",
-  etiqueta: "",
+  etiqueta: "Flores extranjeras",
   descripcion: "Hermoso ramo con peonías rosadas, rosas pequeñas y claveles en tonos pastel. Una combinación delicada y romántica.",
   precio: 2300
 },
@@ -263,7 +263,7 @@ const productosamorino = [
   nombre: "Pretty in Pink",
   categoria: "Diario",
   image: "IMG/ramos 6.jpg",
-  etiqueta: "",
+  etiqueta: "Favoritos",
   descripcion: "Ramo abundante de peonías rosadas y flores de temporada con follaje verde. Un diseño vibrante y fresco para sorprender a alguien especial.",
   precio: 2100
 }  
